@@ -1,0 +1,19 @@
+packages:
+  "framer-motion": "Smooth animations, page transitions, and interactive micro-interactions for a premium feel"
+  "date-fns": "For elegant and robust date formatting across the progress gallery and client views"
+  "lucide-react": "Beautiful, consistent iconography for the dashboard and client interface"
+  "clsx": "Utility for conditionally joining classNames"
+  "tailwind-merge": "Utility to resolve Tailwind class conflicts"
+
+images:
+  - path: "artifacts/iproject-manager/public/images/client-hero-bg.png"
+    description: "A professional, dark, and subtle construction site background with architectural blueprints and glowing green architectural lines. Low contrast, perfect for a header background overlay."
+    aspect_ratio: "16:9"
+  - path: "artifacts/iproject-manager/public/images/empty-state.png"
+    description: "A minimal, abstract 3d illustration of a clipboard, hardhat, and building blocks in a clean studio lighting environment. Soft shadows, predominantly white with subtle green accents."
+    aspect_ratio: "1:1"
+
+notes:
+  - "The app relies on @workspace/api-client-react for all TanStack query hooks."
+  - "Client view relies on a share token matching the project's dynamically generated token."
+  - "Using un-debounced onBlur handlers for table inputs to balance real-time feedback with API limits."
